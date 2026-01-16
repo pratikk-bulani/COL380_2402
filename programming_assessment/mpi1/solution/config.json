@@ -1,0 +1,9 @@
+{
+    "input_path" : "./input_path",
+    "output_path" : "./output_path",
+    "input_file" : "input",
+    "output_file" : "output.txt",
+    "total_files" : 16,
+    "#processes" : 4,
+    "user_name" : ""
+}

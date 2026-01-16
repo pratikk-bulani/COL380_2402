@@ -1,0 +1,10 @@
+{
+    "input_path" : "./input_path",
+    "output_path" : "./output_path",
+    "input_file" : "input.bin",
+    "output_file" : "output.bin",
+    "#threads" : 4,
+    "total_vectors" : 1000,
+    "vector_dimension" : 5,
+    "user_name" : ""
+}
